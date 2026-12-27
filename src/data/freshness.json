@@ -3,9 +3,9 @@
   "claims": [
     {
       "id": "building-statuses",
-      "claim": "Product statuses: TrustKarry closed beta, Pinnr private pilot, RuleNorth in development, Deendemy in development (coming soon).",
+      "claim": "Product statuses: TrustKarry closed beta, Pinnr private pilot, RuleNorth in development, Deendemy live at deendemy.com (owner, 2026-12-26).",
       "where": "src/cinematic/BuildingPage.jsx, press kit",
-      "verifiedAt": "2026-11-07",
+      "verifiedAt": "2026-12-26",
       "maxAgeDays": 45
     },
     {
