@@ -19,7 +19,8 @@ export const pages={
 };
 export const redirects={
  '/newsletter':'/writing#newsletter',
- '/downloads/jatto-abdul-press-kit-v2.3.pdf':'/downloads/jatto-abdul-press-kit-v2.4.pdf',
+ '/downloads/jatto-abdul-press-kit-v2.3.pdf':'/downloads/jatto-abdul-press-kit-v2.5.pdf',
+ '/downloads/jatto-abdul-press-kit-v2.4.pdf':'/downloads/jatto-abdul-press-kit-v2.5.pdf',
  '/projects':'/building','/projects/discova':'/building/discova','/projects/trustkarry':'/building/trustkarry',
  '/projects/minerva':'/building#minerva','/projects/fera':'/building#fera','/projects/heroshe':'/building#heroshe','/projects/ai-experiments':'/building#experiments',
 };
