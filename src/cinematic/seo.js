@@ -8,6 +8,7 @@ export const pages={
  '/writing':['Writing | Jatto Abdul','Essays, poetry, notes and a book in progress. Writing about work, faith, character, and the things I am learning along the way.'],
  '/notes':['Notes | Jatto Abdul','Short observations and weekly reflections on building software, making decisions, and growing without losing yourself.'],
  '/speaking':['Speaking | Jatto Abdul','Videos and conversations about engineering, career, character and faith. Watch my work or invite me to speak.'],
+ '/speaking/mssn-kwara-ivc-2026':['Building a Livelihood That Lasts | Speaking | Jatto Abdul','My talk at the MSSN Kwara 51st Islamic Vacation Course on career, employability and halal entrepreneurship. Download the free ebook and slides.'],
  '/videos':['Videos | Jatto Abdul','Explore my published videos, spoken word and conversations about work, life and faith.'],
  '/mentoring':['Mentoring | Jatto Abdul','Find a place to begin through practical writing, conversations and informal guidance on career, character and faith.'],
  '/building':['Building | Jatto Abdul','Explore the software I build, including Deendemy and Discova, and my engineering contributions with teams.'],

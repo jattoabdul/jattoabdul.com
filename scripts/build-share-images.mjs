@@ -28,6 +28,7 @@ const headlines = {
   '/writing': ['Essays, poems,', 'and notes in progress.'],
   '/notes': ['Still thinking', 'it through.'],
   '/speaking': ['Some ideas come alive', 'in conversation.'],
+  '/speaking/mssn-kwara-ivc-2026': ['Building a livelihood', 'that lasts.'],
   '/videos': ['Keep the', 'conversation going.'],
   '/mentoring': ['You don’t have to figure', 'it all out alone.'],
   '/building': ['Ideas become useful', 'when you build them.'],
