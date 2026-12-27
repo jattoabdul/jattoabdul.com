@@ -5,7 +5,7 @@ export const hostIntro = 'Jatto Abdul is an engineer, entrepreneur, mentor, and 
 export function PressPage(){
   return <article className="p-press-page">
     <div className="p-press-arrival">
-      <div><h1>Press &amp; brand.</h1><p className="p-press-lead">Introducing me, inviting me to speak, or creating something together? Here’s a place to start.</p><a className="p-button" href="/downloads/jatto-abdul-press-kit-v2.4.pdf" download>Download press kit <span aria-hidden="true">↓</span></a><p className="p-download-detail">PDF · One page</p></div>
+      <div><h1>Press &amp; brand.</h1><p className="p-press-lead">Introducing me, inviting me to speak, or creating something together? Here’s a place to start.</p><a className="p-button" href="/downloads/jatto-abdul-press-kit-v2.5.pdf" download>Download press kit <span aria-hidden="true">↓</span></a><p className="p-download-detail">PDF · One page</p></div>
       <img src="/assets/personal/jatto-portrait.webp" alt="Jatto Abdul wearing a maroon top" width="800" height="800"/>
     </div>
     <section aria-labelledby="press-bio"><h2 id="press-bio">A short introduction.</h2><p>{pressBio}</p></section>

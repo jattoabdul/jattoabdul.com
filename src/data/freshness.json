@@ -3,9 +3,9 @@
   "claims": [
     {
       "id": "building-statuses",
-      "claim": "Product statuses: TrustKarry closed beta, Pinnr private pilot, RuleNorth in development, Deendemy in development (coming soon).",
+      "claim": "Product statuses: TrustKarry closed beta, Pinnr private pilot, RuleNorth in development, Deendemy live at deendemy.com (owner, 2026-12-26).",
       "where": "src/cinematic/BuildingPage.jsx, press kit",
-      "verifiedAt": "2026-11-07",
+      "verifiedAt": "2026-12-26",
       "maxAgeDays": 45
     },
     {
@@ -31,9 +31,9 @@
     },
     {
       "id": "press-kit",
-      "claim": "Press kit v2.4: bios, host introduction, topics, selected work, current series.",
-      "where": "public/downloads/jatto-abdul-press-kit-v2.4.pdf (source: Media-Work jatto-abdul/brand/press/2026-11-07-v2.4/build.py)",
-      "verifiedAt": "2026-11-07",
+      "claim": "Press kit v2.5: bios, host introduction, topics, selected work (Deendemy, Pinnr, Discova, TrustKarry), current series.",
+      "where": "public/downloads/jatto-abdul-press-kit-v2.5.pdf (source: Media-Work jatto-abdul/brand/press/2026-12-26-v2.5/build.py)",
+      "verifiedAt": "2026-12-26",
       "maxAgeDays": 90
     },
     {

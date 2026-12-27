@@ -10,7 +10,8 @@ export const pages={
  '/speaking':['Speaking | Jatto Abdul','Videos and conversations about engineering, career, character and faith. Watch my work or invite me to speak.'],
  '/videos':['Videos | Jatto Abdul','Explore my published videos, spoken word and conversations about work, life and faith.'],
  '/mentoring':['Mentoring | Jatto Abdul','Find a place to begin through practical writing, conversations and informal guidance on career, character and faith.'],
- '/building':['Building | Jatto Abdul','Explore the software I build, including Discova and TrustKarry, and my engineering contributions with teams.'],
+ '/building':['Building | Jatto Abdul','Explore the software I build, including Deendemy and Discova, and my engineering contributions with teams.'],
+ '/building/deendemy':['Deendemy | Building | Jatto Abdul','How I am building Deendemy, a home online for masjids, schools and academies, with classes, admissions, giving and membership in one place.'],
  '/building/discova':['Discova | Building | Jatto Abdul','How I am building a calmer way to discover and read useful engineering ideas with Discova.'],
  '/building/trustkarry':['TrustKarry | Building | Jatto Abdul','My work as founding engineer on TrustKarry, connecting senders and travellers through clearer handoff workflows.'],
  '/press':['Press & Brand · Jatto Abdul','Download my press kit and website brand guide, find a short bio and host introduction, or get in touch about a conversation.'],
@@ -19,7 +20,8 @@ export const pages={
 };
 export const redirects={
  '/newsletter':'/writing#newsletter',
- '/downloads/jatto-abdul-press-kit-v2.3.pdf':'/downloads/jatto-abdul-press-kit-v2.4.pdf',
+ '/downloads/jatto-abdul-press-kit-v2.3.pdf':'/downloads/jatto-abdul-press-kit-v2.5.pdf',
+ '/downloads/jatto-abdul-press-kit-v2.4.pdf':'/downloads/jatto-abdul-press-kit-v2.5.pdf',
  '/projects':'/building','/projects/discova':'/building/discova','/projects/trustkarry':'/building/trustkarry',
  '/projects/minerva':'/building#minerva','/projects/fera':'/building#fera','/projects/heroshe':'/building#heroshe','/projects/ai-experiments':'/building#experiments',
 };

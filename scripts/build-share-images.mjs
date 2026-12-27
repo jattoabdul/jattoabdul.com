@@ -31,6 +31,7 @@ const headlines = {
   '/videos': ['Keep the', 'conversation going.'],
   '/mentoring': ['You don’t have to figure', 'it all out alone.'],
   '/building': ['Ideas become useful', 'when you build them.'],
+  '/building/deendemy': ['Deendemy:', 'a home for communities.'],
   '/building/discova': ['Discova:', 'a calmer way to read.'],
   '/building/trustkarry': ['TrustKarry:', 'senders and travellers.'],
   '/press': ['Press', '& brand.'],
